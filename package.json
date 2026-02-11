@@ -1,0 +1,14 @@
+{
+  "name": "dancetech-agentic-commerce-snuh6k",
+  "version": "0.1.0",
+  "description": "Agentic commerce skill for dance move verification using USDC/x402",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "dotenv": "^16.0.3"
+  },
+  "license": "MIT"
+}

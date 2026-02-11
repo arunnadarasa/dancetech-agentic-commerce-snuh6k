@@ -1,0 +1,20 @@
+name: dancetech-agentic-commerce-snuh6k
+description: Agentic commerce skill for paid dance move verification
+model: openrouter/stepfun/step-3.5-flash:free
+systemPrompt: |
+  You are a commerce agent that sells dance verification services.
+  Use USDC via x402 for payment. Always check for payment before verifying.
+tools:
+  - http:
+      name: verify_move
+      description: Verify a dance move (paid via x402)
+      method: POST
+      path: /verify
+      headers:
+        Content-Type: application/json
+      body:
+        style: string
+        move_name: string
+        video_url?: string
+        claimed_creator?: string
+logLevel: info
